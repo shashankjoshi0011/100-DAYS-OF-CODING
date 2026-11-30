@@ -18,11 +18,15 @@ int main() {
     int choice;
     printf("Enter name: "); scanf(" %49[^\n]", p.name);
     printf("1.Male 2.Female 3.Other: "); scanf("%d", &choice);
-    if (choice < 1 || choice > 3) { printf("Invalid gender\n"); return 0; }
+    if (choice < 1 || choice > 3) {
+         printf("Invalid gender\n");
+          return 0; }
     p.gender = (enum Gender)choice;
     printf("Name: %s\n", p.name);
-    if (p.gender == MALE) printf("Gender: Male\n");
-    else if (p.gender == FEMALE) printf("Gender: Female\n");
+    if (p.gender == MALE)
+     printf("Gender: Male\n");
+    else if (p.gender == FEMALE)
+     printf("Gender: Female\n");
     else printf("Gender: Other\n");
     return 0;
 }
