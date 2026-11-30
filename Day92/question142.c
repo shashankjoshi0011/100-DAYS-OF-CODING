@@ -30,7 +30,7 @@ int main()
     }
 
     
-    printf("\n%s \t %d \t %d \n", "Name", "Roll", "Marks");
+    printf("\n%s \t %s \t %s \n", "Name", "Roll", "Marks");
 
     for (int i = 0; i < 5; i++)
     {
